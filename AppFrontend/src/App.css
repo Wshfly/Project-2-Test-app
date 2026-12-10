@@ -658,12 +658,10 @@ grid-template-columns: repeat(8, minmax(0, 1fr));
 .weapon-panel,
 .results-panel {
   grid-column: 1 / -1;
+  grid-row: auto;
 }
 
-.results-panel {
-  grid-column: 2 / span 2;
-  grid-row: 1;
-}
+
 }
 
 @media (max-width: 600px) {
