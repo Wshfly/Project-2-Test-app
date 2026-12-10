@@ -1,0 +1,389 @@
+[
+  {
+    "Accuracy": 20.0,
+    "Range": -0.35,
+    "AbilityID": "BUCKSHOT_ROUNDS",
+    "SupplyMultiplier": 1.3,
+    "BaseInheritance": null,
+    "ID": "BUCKSHOT_ROUNDS",
+    "Name": "Items/BUCKSHOT_ROUNDS/Basic/Name",
+    "Description": "Items/BUCKSHOT_ROUNDS/Description",
+    "InventoryIconID": "ITEM_MusketBallsBuckshot",
+    "BustIconID": null,
+    "Price": 150,
+    "UnitTypeAllowed": "InfantryAndCavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "BUCKSHOT_ROUNDS",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        500.0,
+        250.0,
+        0.0,
+        100.0
+      ],
+      "MinorBattleDropWeights": [
+        100.0,
+        150.0,
+        150.0,
+        100.0
+      ],
+      "MajorBattleDropWeights": [
+        150.0,
+        150.0,
+        150.0,
+        100.0
+      ]
+    }
+  },
+  {
+    "Accuracy": 25.0,
+    "Range": -0.35,
+    "AbilityID": "BUCKSHOT_ROUNDS",
+    "SupplyMultiplier": 1.35,
+    "BaseInheritance": null,
+    "ID": "BUCKSHOT_ROUNDS_2",
+    "Name": "Items/BUCKSHOT_ROUNDS/Good/Name",
+    "Description": "Items/BUCKSHOT_ROUNDS/Description",
+    "InventoryIconID": "ITEM_MusketBallsBuckshot",
+    "BustIconID": null,
+    "Price": 200,
+    "UnitTypeAllowed": "InfantryAndCavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "BUCKSHOT_ROUNDS_2",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        300.0,
+        500.0,
+        500.0,
+        200.0
+      ],
+      "MinorBattleDropWeights": [
+        -350.0,
+        150.0,
+        150.0,
+        200.0
+      ],
+      "MajorBattleDropWeights": [
+        -100.0,
+        150.0,
+        150.0,
+        200.0
+      ]
+    }
+  },
+  {
+    "Accuracy": 30.0,
+    "Range": -0.35,
+    "AbilityID": "BUCKSHOT_ROUNDS",
+    "SupplyMultiplier": 1.4,
+    "BaseInheritance": null,
+    "ID": "BUCKSHOT_ROUNDS_3",
+    "Name": "Items/BUCKSHOT_ROUNDS/Excellent/Name",
+    "Description": "Items/BUCKSHOT_ROUNDS/Description",
+    "InventoryIconID": "ITEM_MusketBallsBuckshot",
+    "BustIconID": null,
+    "Price": 250,
+    "UnitTypeAllowed": "InfantryAndCavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "BUCKSHOT_ROUNDS_3",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        -20.0,
+        250.0,
+        1000.0,
+        300.0
+      ],
+      "MinorBattleDropWeights": [
+        -100100.0,
+        -100.0,
+        400.0,
+        300.0
+      ],
+      "MajorBattleDropWeights": [
+        -1100.0,
+        150.0,
+        650.0,
+        300.0
+      ]
+    }
+  },
+  {
+    "Accuracy": 10.0,
+    "Range": -0.15,
+    "AbilityID": "BUCKANDBALL_ROUNDS",
+    "SupplyMultiplier": 1.2,
+    "BaseInheritance": null,
+    "ID": "BUCKANDBALL_ROUNDS",
+    "Name": "Items/BUCKANDBALL_ROUNDS/Basic/Name",
+    "Description": "Items/BUCKANDBALL_ROUNDS/Description",
+    "InventoryIconID": "ITEM_MusketBallsBuckBall",
+    "BustIconID": null,
+    "Price": 125,
+    "UnitTypeAllowed": "InfantryAndCavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "BUCKANDBALL_ROUNDS",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        450.0,
+        200.0,
+        -50.0,
+        50.0
+      ],
+      "MinorBattleDropWeights": [
+        50.0,
+        100.0,
+        100.0,
+        50.0
+      ],
+      "MajorBattleDropWeights": [
+        100.0,
+        100.0,
+        100.0,
+        50.0
+      ]
+    }
+  },
+  {
+    "Accuracy": 15.0,
+    "Range": -0.15,
+    "AbilityID": "BUCKANDBALL_ROUNDS",
+    "SupplyMultiplier": 1.25,
+    "BaseInheritance": null,
+    "ID": "BUCKANDBALL_ROUNDS_2",
+    "Name": "Items/BUCKANDBALL_ROUNDS/Good/Name",
+    "Description": "Items/BUCKANDBALL_ROUNDS/Description",
+    "InventoryIconID": "ITEM_MusketBallsBuckBall",
+    "BustIconID": null,
+    "Price": 175,
+    "UnitTypeAllowed": "InfantryAndCavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "BUCKANDBALL_ROUNDS_2",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        250.0,
+        450.0,
+        450.0,
+        150.0
+      ],
+      "MinorBattleDropWeights": [
+        -400.0,
+        100.0,
+        100.0,
+        150.0
+      ],
+      "MajorBattleDropWeights": [
+        -150.0,
+        100.0,
+        100.0,
+        150.0
+      ]
+    }
+  },
+  {
+    "Accuracy": 20.0,
+    "Range": -0.15,
+    "AbilityID": "BUCKANDBALL_ROUNDS",
+    "SupplyMultiplier": 1.3,
+    "BaseInheritance": null,
+    "ID": "BUCKANDBALL_ROUNDS_3",
+    "Name": "Items/BUCKANDBALL_ROUNDS/Excellent/Name",
+    "Description": "Items/BUCKANDBALL_ROUNDS/Description",
+    "InventoryIconID": "ITEM_MusketBallsBuckBall",
+    "BustIconID": null,
+    "Price": 225,
+    "UnitTypeAllowed": "InfantryAndCavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "BUCKANDBALL_ROUNDS_3",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        -70.0,
+        200.0,
+        950.0,
+        250.0
+      ],
+      "MinorBattleDropWeights": [
+        -100150.0,
+        -150.0,
+        350.0,
+        250.0
+      ],
+      "MajorBattleDropWeights": [
+        -1150.0,
+        100.0,
+        600.0,
+        250.0
+      ]
+    }
+  },
+  {
+    "Accuracy": 5.0,
+    "Range": 0.1,
+    "AbilityID": "QUATERED_MUSKET_BALLS",
+    "SupplyMultiplier": 1.15,
+    "BaseInheritance": null,
+    "ID": "QUATERED_MUSKET_BALLS",
+    "Name": "Items/QUATERED_MUSKET_BALLS/Basic/Name",
+    "Description": "Items/QUATERED_MUSKET_BALLS/Description",
+    "InventoryIconID": "ITEM_MusketBallsQuartered",
+    "BustIconID": null,
+    "Price": 130,
+    "UnitTypeAllowed": "InfantryAndCavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "QUATERED_MUSKET_BALLS",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        400.0,
+        150.0,
+        -100.0,
+        0.0
+      ],
+      "MinorBattleDropWeights": [
+        0.0,
+        50.0,
+        50.0,
+        0.0
+      ],
+      "MajorBattleDropWeights": [
+        50.0,
+        50.0,
+        50.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "Accuracy": 10.0,
+    "Range": 0.1,
+    "AbilityID": "QUATERED_MUSKET_BALLS",
+    "SupplyMultiplier": 1.2,
+    "BaseInheritance": null,
+    "ID": "QUATERED_MUSKET_BALLS_2",
+    "Name": "Items/QUATERED_MUSKET_BALLS/Good/Name",
+    "Description": "Items/QUATERED_MUSKET_BALLS/Description",
+    "InventoryIconID": "ITEM_MusketBallsQuartered",
+    "BustIconID": null,
+    "Price": 180,
+    "UnitTypeAllowed": "InfantryAndCavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "QUATERED_MUSKET_BALLS_2",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        200.0,
+        400.0,
+        400.0,
+        100.0
+      ],
+      "MinorBattleDropWeights": [
+        -450.0,
+        50.0,
+        50.0,
+        100.0
+      ],
+      "MajorBattleDropWeights": [
+        -200.0,
+        50.0,
+        50.0,
+        100.0
+      ]
+    }
+  },
+  {
+    "Accuracy": 15.0,
+    "Range": 0.1,
+    "AbilityID": "QUATERED_MUSKET_BALLS",
+    "SupplyMultiplier": 1.25,
+    "BaseInheritance": null,
+    "ID": "QUATERED_MUSKET_BALLS_3",
+    "Name": "Items/QUATERED_MUSKET_BALLS/Excellent/Name",
+    "Description": "Items/QUATERED_MUSKET_BALLS/Description",
+    "InventoryIconID": "ITEM_MusketBallsQuartered",
+    "BustIconID": null,
+    "Price": 230,
+    "UnitTypeAllowed": "InfantryAndCavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "QUATERED_MUSKET_BALLS_3",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        -120.0,
+        150.0,
+        900.0,
+        200.0
+      ],
+      "MinorBattleDropWeights": [
+        -100200.0,
+        -200.0,
+        300.0,
+        200.0
+      ],
+      "MajorBattleDropWeights": [
+        -1200.0,
+        50.0,
+        550.0,
+        200.0
+      ]
+    }
+  }
+]

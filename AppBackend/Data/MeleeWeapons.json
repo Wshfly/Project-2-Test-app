@@ -1,0 +1,1042 @@
+[
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.0,
+      "MeleeDamage": 0.0,
+      "ChargeAttackDamage": 0.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": 0.0,
+    "Morale": 0.0,
+    "BaseInheritance": null,
+    "ID": "WORN_SWORDS",
+    "Name": "Weapon/WORN_SWORDS/Name",
+    "Description": "Weapon/WORN_SWORDS/Desc",
+    "InventoryIconID": "WORN_SWORDS",
+    "BustIconID": "Card_SWORD_STRAIGHT",
+    "Price": 0,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "WORN_SWORDS",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        -9500.0,
+        -9700.0,
+        -9925.0,
+        -9825.0
+      ],
+      "MinorBattleDropWeights": [
+        -9900.0,
+        -9850.0,
+        -9850.0,
+        -10000.0
+      ],
+      "MajorBattleDropWeights": [
+        -9850.0,
+        -9850.0,
+        -9850.0,
+        -10000.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.0,
+      "MeleeDamage": 1.0,
+      "ChargeAttackDamage": 3.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": 2.0,
+    "Morale": 0.0,
+    "BaseInheritance": null,
+    "ID": "WORN_SABRES",
+    "Name": "Weapon/WORN_SABRES/Name",
+    "Description": "Weapon/WORN_SABRES/Desc",
+    "InventoryIconID": "WORN_SABRES",
+    "BustIconID": "Card_SWORD_CURVED",
+    "Price": 35,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "WORN_SABRES",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        -9500.0,
+        -9700.0,
+        -9925.0,
+        -9825.0
+      ],
+      "MinorBattleDropWeights": [
+        -9900.0,
+        -9850.0,
+        -9850.0,
+        -10000.0
+      ],
+      "MajorBattleDropWeights": [
+        -9850.0,
+        -9850.0,
+        -9850.0,
+        -10000.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.0,
+      "MeleeDamage": 2.0,
+      "ChargeAttackDamage": 10.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": 5.0,
+    "Morale": 0.0,
+    "BaseInheritance": null,
+    "ID": "HUSSAR_SABRES",
+    "Name": "Weapon/HUSSAR_SABRES/Name",
+    "Description": "Weapon/HUSSAR_SABRES/Desc",
+    "InventoryIconID": "HUSSAR_SABRES",
+    "BustIconID": "Card_SWORD_CURVED",
+    "Price": 175,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "HUSSAR_SABRES",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        550.0,
+        350.0,
+        125.0,
+        225.0
+      ],
+      "MinorBattleDropWeights": [
+        150.0,
+        200.0,
+        200.0,
+        50.0
+      ],
+      "MajorBattleDropWeights": [
+        200.0,
+        200.0,
+        200.0,
+        50.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.0,
+      "MeleeDamage": 5.0,
+      "ChargeAttackDamage": 6.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": 0.0,
+    "Morale": 0.0,
+    "BaseInheritance": null,
+    "ID": "DRAGOON_SWORDS",
+    "Name": "Weapon/DRAGOON_SWORDS/Name",
+    "Description": "Weapon/DRAGOON_SWORDS/Desc",
+    "InventoryIconID": "DRAGOON_SWORDS",
+    "BustIconID": "Card_SWORD_STRAIGHT",
+    "Price": 150,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "DRAGOON_SWORDS",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        550.0,
+        350.0,
+        125.0,
+        225.0
+      ],
+      "MinorBattleDropWeights": [
+        150.0,
+        200.0,
+        200.0,
+        50.0
+      ],
+      "MajorBattleDropWeights": [
+        200.0,
+        200.0,
+        200.0,
+        50.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.0,
+      "MeleeDamage": 10.0,
+      "ChargeAttackDamage": 5.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": -5.0,
+    "Morale": 2.0,
+    "BaseInheritance": null,
+    "ID": "CUIRASSIER_SWORDS",
+    "Name": "Weapon/CUIRASSIER_SWORDS/Name",
+    "Description": "Weapon/CUIRASSIER_SWORDS/Desc",
+    "InventoryIconID": "CUIRASSIER_SWORDS",
+    "BustIconID": "Card_SWORD_STRAIGHT",
+    "Price": 200,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "CUIRASSIER_SWORDS",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        510.0,
+        310.0,
+        85.0,
+        185.0
+      ],
+      "MinorBattleDropWeights": [
+        110.0,
+        160.0,
+        160.0,
+        10.0
+      ],
+      "MajorBattleDropWeights": [
+        160.0,
+        160.0,
+        160.0,
+        10.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.0,
+      "MeleeDamage": 6.0,
+      "ChargeAttackDamage": 8.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": 0.0,
+    "Morale": 2.0,
+    "BaseInheritance": null,
+    "ID": "BASKET_HILT_BROADSWORDS",
+    "Name": "Weapon/BASKET_HILT_BROADSWORDS/Name",
+    "Description": "Weapon/BASKET_HILT_BROADSWORDS/Desc",
+    "InventoryIconID": "BASKET_HILT_BROADSWORDS",
+    "BustIconID": "Card_SWORD_STRAIGHT",
+    "Price": 225,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "BASKET_HILT_BROADSWORDS",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        250.0,
+        50.0,
+        -175.0,
+        -75.0
+      ],
+      "MinorBattleDropWeights": [
+        -150.0,
+        -100.0,
+        -100.0,
+        -250.0
+      ],
+      "MajorBattleDropWeights": [
+        -100.0,
+        -100.0,
+        -100.0,
+        -250.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.0,
+      "MeleeDamage": 8.0,
+      "ChargeAttackDamage": 6.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": -4.0,
+    "Morale": 4.0,
+    "BaseInheritance": null,
+    "ID": "HEAVY_SABRES",
+    "Name": "Weapon/HEAVY_SABRES/Name",
+    "Description": "Weapon/HEAVY_SABRES/Desc",
+    "InventoryIconID": "HEAVY_SABRES",
+    "BustIconID": "Card_SWORD_CURVED",
+    "Price": 200,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "HEAVY_SABRES",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        250.0,
+        50.0,
+        -175.0,
+        -75.0
+      ],
+      "MinorBattleDropWeights": [
+        -150.0,
+        -100.0,
+        -100.0,
+        -250.0
+      ],
+      "MajorBattleDropWeights": [
+        -100.0,
+        -100.0,
+        -100.0,
+        -250.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.0,
+      "MeleeDamage": 12.0,
+      "ChargeAttackDamage": 5.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": -6.0,
+    "Morale": 6.0,
+    "BaseInheritance": null,
+    "ID": "PALLASCH_SWORDS",
+    "Name": "Weapon/PALLASCH_SWORDS/Name",
+    "Description": "Weapon/PALLASCH_SWORDS/Desc",
+    "InventoryIconID": "PALLASCH_SWORDS",
+    "BustIconID": "Card_SWORD_STRAIGHT",
+    "Price": 250,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "PALLASCH_SWORDS",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        250.0,
+        50.0,
+        -175.0,
+        -75.0
+      ],
+      "MinorBattleDropWeights": [
+        -150.0,
+        -100.0,
+        -100.0,
+        -250.0
+      ],
+      "MajorBattleDropWeights": [
+        -100.0,
+        -100.0,
+        -100.0,
+        -250.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.3,
+      "MeleeDamage": 4.0,
+      "ChargeAttackDamage": 12.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": 5.0,
+    "Morale": 0.0,
+    "BaseInheritance": null,
+    "ID": "REINFORCED_HUSSAR_SABRES",
+    "Name": "Weapon/REINFORCED_HUSSAR_SABRES/Name",
+    "Description": "Weapon/HUSSAR_SABRES/Desc",
+    "InventoryIconID": "HUSSAR_SABRES",
+    "BustIconID": "Card_SWORD_CURVED",
+    "Price": 235,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "REINFORCED_HUSSAR_SABRES",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        350.0,
+        600.0,
+        625.0,
+        325.0
+      ],
+      "MinorBattleDropWeights": [
+        -300.0,
+        200.0,
+        200.0,
+        150.0
+      ],
+      "MajorBattleDropWeights": [
+        -50.0,
+        200.0,
+        200.0,
+        150.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.3,
+      "MeleeDamage": 7.0,
+      "ChargeAttackDamage": 8.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": 0.0,
+    "Morale": 0.0,
+    "BaseInheritance": null,
+    "ID": "REINFORCED_DRAGOON_SWORDS",
+    "Name": "Weapon/REINFORCED_DRAGOON_SWORDS/Name",
+    "Description": "Weapon/DRAGOON_SWORDS/Desc",
+    "InventoryIconID": "DRAGOON_SWORDS",
+    "BustIconID": "Card_SWORD_STRAIGHT",
+    "Price": 210,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "REINFORCED_DRAGOON_SWORDS",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        350.0,
+        600.0,
+        625.0,
+        325.0
+      ],
+      "MinorBattleDropWeights": [
+        -300.0,
+        200.0,
+        200.0,
+        150.0
+      ],
+      "MajorBattleDropWeights": [
+        -50.0,
+        200.0,
+        200.0,
+        150.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.3,
+      "MeleeDamage": 12.0,
+      "ChargeAttackDamage": 7.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": -5.0,
+    "Morale": 2.0,
+    "BaseInheritance": null,
+    "ID": "REINFORCED_CUIRASSIER_SWORDS",
+    "Name": "Weapon/REINFORCED_CUIRASSIER_SWORDS/Name",
+    "Description": "Weapon/CUIRASSIER_SWORDS/Desc",
+    "InventoryIconID": "CUIRASSIER_SWORDS",
+    "BustIconID": "Card_SWORD_STRAIGHT",
+    "Price": 260,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "REINFORCED_CUIRASSIER_SWORDS",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        310.0,
+        560.0,
+        585.0,
+        285.0
+      ],
+      "MinorBattleDropWeights": [
+        -340.0,
+        160.0,
+        160.0,
+        110.0
+      ],
+      "MajorBattleDropWeights": [
+        -90.0,
+        160.0,
+        160.0,
+        110.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.3,
+      "MeleeDamage": 8.0,
+      "ChargeAttackDamage": 10.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": 0.0,
+    "Morale": 2.0,
+    "BaseInheritance": null,
+    "ID": "REINFORCED_BASKET_HILT_BROADSWORDS",
+    "Name": "Weapon/REINFORCED_BASKET_HILT_BROADSWORDS/Name",
+    "Description": "Weapon/BASKET_HILT_BROADSWORDS/Desc",
+    "InventoryIconID": "BASKET_HILT_BROADSWORDS",
+    "BustIconID": "Card_SWORD_STRAIGHT",
+    "Price": 285,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "REINFORCED_BASKET_HILT_BROADSWORDS",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        50.0,
+        300.0,
+        325.0,
+        25.0
+      ],
+      "MinorBattleDropWeights": [
+        -600.0,
+        -100.0,
+        -100.0,
+        -150.0
+      ],
+      "MajorBattleDropWeights": [
+        -350.0,
+        -100.0,
+        -100.0,
+        -150.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.3,
+      "MeleeDamage": 10.0,
+      "ChargeAttackDamage": 8.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": -4.0,
+    "Morale": 4.0,
+    "BaseInheritance": null,
+    "ID": "REINFORCED_HEAVY_SABRES",
+    "Name": "Weapon/REINFORCED_HEAVY_SABRES/Name",
+    "Description": "Weapon/HEAVY_SABRES/Desc",
+    "InventoryIconID": "HEAVY_SABRES",
+    "BustIconID": "Card_SWORD_CURVED",
+    "Price": 260,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "REINFORCED_HEAVY_SABRES",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        50.0,
+        300.0,
+        325.0,
+        25.0
+      ],
+      "MinorBattleDropWeights": [
+        -600.0,
+        -100.0,
+        -100.0,
+        -150.0
+      ],
+      "MajorBattleDropWeights": [
+        -350.0,
+        -100.0,
+        -100.0,
+        -150.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.3,
+      "MeleeDamage": 14.0,
+      "ChargeAttackDamage": 7.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": -6.0,
+    "Morale": 6.0,
+    "BaseInheritance": null,
+    "ID": "REINFORCED_PALLASCH_SWORDS",
+    "Name": "Weapon/REINFORCED_PALLASCH_SWORDS/Name",
+    "Description": "Weapon/PALLASCH_SWORDS/Desc",
+    "InventoryIconID": "PALLASCH_SWORDS",
+    "BustIconID": "Card_SWORD_STRAIGHT",
+    "Price": 310,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "REINFORCED_PALLASCH_SWORDS",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        50.0,
+        300.0,
+        325.0,
+        25.0
+      ],
+      "MinorBattleDropWeights": [
+        -600.0,
+        -100.0,
+        -100.0,
+        -150.0
+      ],
+      "MajorBattleDropWeights": [
+        -350.0,
+        -100.0,
+        -100.0,
+        -150.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.6,
+      "MeleeDamage": 6.0,
+      "ChargeAttackDamage": 14.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": 5.0,
+    "Morale": 0.0,
+    "BaseInheritance": null,
+    "ID": "SUPERIOR_HUSSAR_SABRES",
+    "Name": "Weapon/SUPERIOR_HUSSAR_SABRES/Name",
+    "Description": "Weapon/HUSSAR_SABRES/Desc",
+    "InventoryIconID": "HUSSAR_SABRES",
+    "BustIconID": "Card_SWORD_CURVED",
+    "Price": 295,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "SUPERIOR_HUSSAR_SABRES",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        30.0,
+        350.0,
+        1125.0,
+        425.0
+      ],
+      "MinorBattleDropWeights": [
+        -100050.0,
+        -50.0,
+        450.0,
+        250.0
+      ],
+      "MajorBattleDropWeights": [
+        -1050.0,
+        200.0,
+        700.0,
+        250.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.6,
+      "MeleeDamage": 9.0,
+      "ChargeAttackDamage": 10.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": 0.0,
+    "Morale": 0.0,
+    "BaseInheritance": null,
+    "ID": "SUPERIOR_DRAGOON_SWORDS",
+    "Name": "Weapon/SUPERIOR_DRAGOON_SWORDS/Name",
+    "Description": "Weapon/DRAGOON_SWORDS/Desc",
+    "InventoryIconID": "DRAGOON_SWORDS",
+    "BustIconID": "Card_SWORD_STRAIGHT",
+    "Price": 270,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "SUPERIOR_DRAGOON_SWORDS",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        30.0,
+        350.0,
+        1125.0,
+        425.0
+      ],
+      "MinorBattleDropWeights": [
+        -100050.0,
+        -50.0,
+        450.0,
+        250.0
+      ],
+      "MajorBattleDropWeights": [
+        -1050.0,
+        200.0,
+        700.0,
+        250.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.6,
+      "MeleeDamage": 14.0,
+      "ChargeAttackDamage": 9.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": -5.0,
+    "Morale": 2.0,
+    "BaseInheritance": null,
+    "ID": "SUPERIOR_CUIRASSIER_SWORDS",
+    "Name": "Weapon/SUPERIOR_CUIRASSIER_SWORDS/Name",
+    "Description": "Weapon/CUIRASSIER_SWORDS/Desc",
+    "InventoryIconID": "CUIRASSIER_SWORDS",
+    "BustIconID": "Card_SWORD_STRAIGHT",
+    "Price": 320,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "SUPERIOR_CUIRASSIER_SWORDS",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        -10.0,
+        310.0,
+        1085.0,
+        385.0
+      ],
+      "MinorBattleDropWeights": [
+        -100090.0,
+        -90.0,
+        410.0,
+        210.0
+      ],
+      "MajorBattleDropWeights": [
+        -1090.0,
+        160.0,
+        660.0,
+        210.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.6,
+      "MeleeDamage": 10.0,
+      "ChargeAttackDamage": 12.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": 0.0,
+    "Morale": 2.0,
+    "BaseInheritance": null,
+    "ID": "SUPERIOR_BASKET_HILT_BROADSWORDS",
+    "Name": "Weapon/SUPERIOR_BASKET_HILT_BROADSWORDS/Name",
+    "Description": "Weapon/BASKET_HILT_BROADSWORDS/Desc",
+    "InventoryIconID": "BASKET_HILT_BROADSWORDS",
+    "BustIconID": "Card_SWORD_STRAIGHT",
+    "Price": 345,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "SUPERIOR_BASKET_HILT_BROADSWORDS",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        -270.0,
+        50.0,
+        825.0,
+        125.0
+      ],
+      "MinorBattleDropWeights": [
+        -100350.0,
+        -350.0,
+        150.0,
+        -50.0
+      ],
+      "MajorBattleDropWeights": [
+        -1350.0,
+        -100.0,
+        400.0,
+        -50.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.6,
+      "MeleeDamage": 12.0,
+      "ChargeAttackDamage": 10.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": -4.0,
+    "Morale": 4.0,
+    "BaseInheritance": null,
+    "ID": "SUPERIOR_HEAVY_SABRES",
+    "Name": "Weapon/SUPERIOR_HEAVY_SABRES/Name",
+    "Description": "Weapon/HEAVY_SABRES/Desc",
+    "InventoryIconID": "HEAVY_SABRES",
+    "BustIconID": "Card_SWORD_CURVED",
+    "Price": 320,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "SUPERIOR_HEAVY_SABRES",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        -270.0,
+        50.0,
+        825.0,
+        125.0
+      ],
+      "MinorBattleDropWeights": [
+        -100350.0,
+        -350.0,
+        150.0,
+        -50.0
+      ],
+      "MajorBattleDropWeights": [
+        -1350.0,
+        -100.0,
+        400.0,
+        -50.0
+      ]
+    }
+  },
+  {
+    "MeleeComponentData": {
+      "MeleeAttackSpeed": 0.0,
+      "MeleeRange": 3.6,
+      "MeleeDamage": 16.0,
+      "ChargeAttackDamage": 9.0
+    },
+    "ModelID": "Sword_01",
+    "WeaponType": "SWORD",
+    "Stamina": -6.0,
+    "Morale": 6.0,
+    "BaseInheritance": null,
+    "ID": "SUPERIOR_PALLASCH_SWORDS",
+    "Name": "Weapon/SUPERIOR_PALLASCH_SWORDS/Name",
+    "Description": "Weapon/PALLASCH_SWORDS/Desc",
+    "InventoryIconID": "PALLASCH_SWORDS",
+    "BustIconID": "Card_SWORD_STRAIGHT",
+    "Price": 370,
+    "UnitTypeAllowed": "Cavalry",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "WEAPON",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "$type": "GameData.CampaignMoc.WeaponGenerationData, GameCore",
+      "Nationality": null,
+      "WeaponType": "SWORD",
+      "ID": "SUPERIOR_PALLASCH_SWORDS",
+      "ItemType": "WEAPON",
+      "Qunatity": 1,
+      "ShopWeights": [
+        -270.0,
+        50.0,
+        825.0,
+        125.0
+      ],
+      "MinorBattleDropWeights": [
+        -100350.0,
+        -350.0,
+        150.0,
+        -50.0
+      ],
+      "MajorBattleDropWeights": [
+        -1350.0,
+        -100.0,
+        400.0,
+        -50.0
+      ]
+    }
+  }
+]

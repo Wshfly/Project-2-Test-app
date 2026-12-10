@@ -1,0 +1,407 @@
+[
+  {
+    "DeploymentSprite": "TEST_DEPLOYABLE",
+    "AbilityID": "WOODEN_STAKES",
+    "DeployableModelID": "WOODEN_STAKES",
+    "Cover": 0.0,
+    "MeleeDamageReceived": -0.1,
+    "ChargeResistance": 0.4,
+    "BaseInheritance": null,
+    "ID": "WOODEN_STAKES",
+    "Name": "Items/WOODEN_STAKES/Basic/Name",
+    "Description": "Items/WOODEN_STAKES/Description",
+    "InventoryIconID": "ITEM_WoodenStakes",
+    "BustIconID": null,
+    "Price": 40,
+    "UnitTypeAllowed": "InfantryAndArtillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "FIELD_WORKS",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "WOODEN_STAKES",
+      "ItemType": "FIELD_WORKS",
+      "Qunatity": 0,
+      "ShopWeights": [
+        350.0,
+        250.0,
+        150.0,
+        100.0
+      ],
+      "MinorBattleDropWeights": [
+        150.0,
+        200.0,
+        200.0,
+        100.0
+      ],
+      "MajorBattleDropWeights": [
+        200.0,
+        200.0,
+        200.0,
+        100.0
+      ]
+    }
+  },
+  {
+    "DeploymentSprite": "TEST_DEPLOYABLE",
+    "AbilityID": "WOODEN_STAKES",
+    "DeployableModelID": "WOODEN_STAKES",
+    "Cover": 0.0,
+    "MeleeDamageReceived": -0.1,
+    "ChargeResistance": 0.6,
+    "BaseInheritance": null,
+    "ID": "WOODEN_STAKES_2",
+    "Name": "Items/WOODEN_STAKES/Good/Name",
+    "Description": "Items/WOODEN_STAKES/Description",
+    "InventoryIconID": "ITEM_WoodenStakes",
+    "BustIconID": null,
+    "Price": 90,
+    "UnitTypeAllowed": "InfantryAndArtillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "FIELD_WORKS",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "WOODEN_STAKES_2",
+      "ItemType": "FIELD_WORKS",
+      "Qunatity": 0,
+      "ShopWeights": [
+        150.0,
+        500.0,
+        650.0,
+        200.0
+      ],
+      "MinorBattleDropWeights": [
+        -300.0,
+        200.0,
+        200.0,
+        200.0
+      ],
+      "MajorBattleDropWeights": [
+        -50.0,
+        200.0,
+        200.0,
+        200.0
+      ]
+    }
+  },
+  {
+    "DeploymentSprite": "TEST_DEPLOYABLE",
+    "AbilityID": "WOODEN_STAKES",
+    "DeployableModelID": "WOODEN_STAKES",
+    "Cover": 0.0,
+    "MeleeDamageReceived": -0.1,
+    "ChargeResistance": 0.8,
+    "BaseInheritance": null,
+    "ID": "WOODEN_STAKES_3",
+    "Name": "Items/WOODEN_STAKES/Excellent/Name",
+    "Description": "Items/WOODEN_STAKES/Description",
+    "InventoryIconID": "ITEM_WoodenStakes",
+    "BustIconID": null,
+    "Price": 140,
+    "UnitTypeAllowed": "InfantryAndArtillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "FIELD_WORKS",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "WOODEN_STAKES_3",
+      "ItemType": "FIELD_WORKS",
+      "Qunatity": 0,
+      "ShopWeights": [
+        -170.0,
+        250.0,
+        1150.0,
+        300.0
+      ],
+      "MinorBattleDropWeights": [
+        -100050.0,
+        -50.0,
+        450.0,
+        300.0
+      ],
+      "MajorBattleDropWeights": [
+        -1050.0,
+        200.0,
+        700.0,
+        300.0
+      ]
+    }
+  },
+  {
+    "DeploymentSprite": "TEST_DEPLOYABLE",
+    "AbilityID": "CHEVAUX_DE_FRISE",
+    "DeployableModelID": "CHEVAUX_DE_FRISE",
+    "Cover": 0.0,
+    "MeleeDamageReceived": -0.5,
+    "ChargeResistance": 0.1,
+    "BaseInheritance": null,
+    "ID": "CHEVAUX_DE_FRISE",
+    "Name": "Items/CHEVAUX_DE_FRISE/Basic/Name",
+    "Description": "Items/CHEVAUX_DE_FRISE/Description",
+    "InventoryIconID": "ITEM_ChevauxDeFrise",
+    "BustIconID": null,
+    "Price": 100,
+    "UnitTypeAllowed": "InfantryAndArtillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "FIELD_WORKS",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "CHEVAUX_DE_FRISE",
+      "ItemType": "FIELD_WORKS",
+      "Qunatity": 0,
+      "ShopWeights": [
+        350.0,
+        250.0,
+        150.0,
+        100.0
+      ],
+      "MinorBattleDropWeights": [
+        150.0,
+        200.0,
+        200.0,
+        100.0
+      ],
+      "MajorBattleDropWeights": [
+        200.0,
+        200.0,
+        200.0,
+        100.0
+      ]
+    }
+  },
+  {
+    "DeploymentSprite": "TEST_DEPLOYABLE",
+    "AbilityID": "CHEVAUX_DE_FRISE",
+    "DeployableModelID": "CHEVAUX_DE_FRISE",
+    "Cover": 0.0,
+    "MeleeDamageReceived": -0.6,
+    "ChargeResistance": 0.2,
+    "BaseInheritance": null,
+    "ID": "CHEVAUX_DE_FRISE_2",
+    "Name": "Items/CHEVAUX_DE_FRISE/Good/Name",
+    "Description": "Items/CHEVAUX_DE_FRISE/Description",
+    "InventoryIconID": "ITEM_ChevauxDeFrise",
+    "BustIconID": null,
+    "Price": 150,
+    "UnitTypeAllowed": "InfantryAndArtillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "FIELD_WORKS",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "CHEVAUX_DE_FRISE_2",
+      "ItemType": "FIELD_WORKS",
+      "Qunatity": 0,
+      "ShopWeights": [
+        150.0,
+        500.0,
+        650.0,
+        200.0
+      ],
+      "MinorBattleDropWeights": [
+        -300.0,
+        200.0,
+        200.0,
+        200.0
+      ],
+      "MajorBattleDropWeights": [
+        -50.0,
+        200.0,
+        200.0,
+        200.0
+      ]
+    }
+  },
+  {
+    "DeploymentSprite": "TEST_DEPLOYABLE",
+    "AbilityID": "CHEVAUX_DE_FRISE",
+    "DeployableModelID": "CHEVAUX_DE_FRISE",
+    "Cover": 0.0,
+    "MeleeDamageReceived": -0.7,
+    "ChargeResistance": 0.3,
+    "BaseInheritance": null,
+    "ID": "CHEVAUX_DE_FRISE_3",
+    "Name": "Items/CHEVAUX_DE_FRISE/Excellent/Name",
+    "Description": "Items/CHEVAUX_DE_FRISE/Description",
+    "InventoryIconID": "ITEM_ChevauxDeFrise",
+    "BustIconID": null,
+    "Price": 200,
+    "UnitTypeAllowed": "InfantryAndArtillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "FIELD_WORKS",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "CHEVAUX_DE_FRISE_3",
+      "ItemType": "FIELD_WORKS",
+      "Qunatity": 0,
+      "ShopWeights": [
+        -170.0,
+        250.0,
+        1150.0,
+        300.0
+      ],
+      "MinorBattleDropWeights": [
+        -100050.0,
+        -50.0,
+        450.0,
+        300.0
+      ],
+      "MajorBattleDropWeights": [
+        -1050.0,
+        200.0,
+        700.0,
+        300.0
+      ]
+    }
+  },
+  {
+    "DeploymentSprite": "TEST_DEPLOYABLE",
+    "AbilityID": "EARTHWORKS",
+    "DeployableModelID": "EARTHWORKS",
+    "Cover": 0.15,
+    "MeleeDamageReceived": 0.0,
+    "ChargeResistance": 0.05,
+    "BaseInheritance": null,
+    "ID": "EARTHWORKS",
+    "Name": "Items/EARTHWORKS/Basic/Name",
+    "Description": "Items/EARTHWORKS/Description",
+    "InventoryIconID": "ITEM_Earthworks",
+    "BustIconID": null,
+    "Price": 175,
+    "UnitTypeAllowed": "InfantryAndArtillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "FIELD_WORKS",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "EARTHWORKS",
+      "ItemType": "FIELD_WORKS",
+      "Qunatity": 0,
+      "ShopWeights": [
+        350.0,
+        250.0,
+        150.0,
+        100.0
+      ],
+      "MinorBattleDropWeights": [
+        150.0,
+        200.0,
+        200.0,
+        100.0
+      ],
+      "MajorBattleDropWeights": [
+        200.0,
+        200.0,
+        200.0,
+        100.0
+      ]
+    }
+  },
+  {
+    "DeploymentSprite": "TEST_DEPLOYABLE",
+    "AbilityID": "EARTHWORKS",
+    "DeployableModelID": "EARTHWORKS",
+    "Cover": 0.2,
+    "MeleeDamageReceived": 0.0,
+    "ChargeResistance": 0.05,
+    "BaseInheritance": null,
+    "ID": "EARTHWORKS_2",
+    "Name": "Items/EARTHWORKS/Good/Name",
+    "Description": "Items/EARTHWORKS/Description",
+    "InventoryIconID": "ITEM_Earthworks",
+    "BustIconID": null,
+    "Price": 225,
+    "UnitTypeAllowed": "InfantryAndArtillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "FIELD_WORKS",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "EARTHWORKS_2",
+      "ItemType": "FIELD_WORKS",
+      "Qunatity": 0,
+      "ShopWeights": [
+        150.0,
+        500.0,
+        650.0,
+        200.0
+      ],
+      "MinorBattleDropWeights": [
+        -300.0,
+        200.0,
+        200.0,
+        200.0
+      ],
+      "MajorBattleDropWeights": [
+        -50.0,
+        200.0,
+        200.0,
+        200.0
+      ]
+    }
+  },
+  {
+    "DeploymentSprite": "TEST_DEPLOYABLE",
+    "AbilityID": "EARTHWORKS",
+    "DeployableModelID": "EARTHWORKS",
+    "Cover": 0.25,
+    "MeleeDamageReceived": 0.0,
+    "ChargeResistance": 0.05,
+    "BaseInheritance": null,
+    "ID": "EARTHWORKS_3",
+    "Name": "Items/EARTHWORKS/Excellent/Name",
+    "Description": "Items/EARTHWORKS/Description",
+    "InventoryIconID": "ITEM_Earthworks",
+    "BustIconID": null,
+    "Price": 275,
+    "UnitTypeAllowed": "InfantryAndArtillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "FIELD_WORKS",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "EARTHWORKS_3",
+      "ItemType": "FIELD_WORKS",
+      "Qunatity": 0,
+      "ShopWeights": [
+        -170.0,
+        250.0,
+        1150.0,
+        300.0
+      ],
+      "MinorBattleDropWeights": [
+        -100050.0,
+        -50.0,
+        450.0,
+        300.0
+      ],
+      "MajorBattleDropWeights": [
+        -1050.0,
+        200.0,
+        700.0,
+        300.0
+      ]
+    }
+  }
+]

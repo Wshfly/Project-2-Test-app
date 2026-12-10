@@ -1,0 +1,389 @@
+[
+  {
+    "Damage": 12,
+    "Range": -0.55,
+    "SupplyMultiplier": 3.5,
+    "ArtilleryShotType": "Cannister",
+    "BaseInheritance": null,
+    "ID": "CANISTER",
+    "Name": "Items/CANISTER/Basic/Name",
+    "Description": "Items/CANISTER/Description",
+    "InventoryIconID": "ITEM_CanisterSingle",
+    "BustIconID": null,
+    "Price": 75,
+    "UnitTypeAllowed": "Artillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "CANISTER",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        500.0,
+        250.0,
+        0.0,
+        100.0
+      ],
+      "MinorBattleDropWeights": [
+        100.0,
+        150.0,
+        150.0,
+        100.0
+      ],
+      "MajorBattleDropWeights": [
+        150.0,
+        150.0,
+        150.0,
+        100.0
+      ]
+    }
+  },
+  {
+    "Damage": 16,
+    "Range": -0.55,
+    "SupplyMultiplier": 3.5,
+    "ArtilleryShotType": "Cannister",
+    "BaseInheritance": null,
+    "ID": "CANISTER_2",
+    "Name": "Items/CANISTER/Good/Name",
+    "Description": "Items/CANISTER/Description",
+    "InventoryIconID": "ITEM_CanisterSingle",
+    "BustIconID": null,
+    "Price": 125,
+    "UnitTypeAllowed": "Artillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "CANISTER_2",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        300.0,
+        500.0,
+        500.0,
+        200.0
+      ],
+      "MinorBattleDropWeights": [
+        -350.0,
+        150.0,
+        150.0,
+        200.0
+      ],
+      "MajorBattleDropWeights": [
+        -100.0,
+        150.0,
+        150.0,
+        200.0
+      ]
+    }
+  },
+  {
+    "Damage": 20,
+    "Range": -0.55,
+    "SupplyMultiplier": 3.5,
+    "ArtilleryShotType": "Cannister",
+    "BaseInheritance": null,
+    "ID": "CANISTER_3",
+    "Name": "Items/CANISTER/Excellent/Name",
+    "Description": "Items/CANISTER/Description",
+    "InventoryIconID": "ITEM_CanisterSingle",
+    "BustIconID": null,
+    "Price": 175,
+    "UnitTypeAllowed": "Artillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "CANISTER_3",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        -20.0,
+        250.0,
+        1000.0,
+        300.0
+      ],
+      "MinorBattleDropWeights": [
+        -100100.0,
+        -100.0,
+        400.0,
+        300.0
+      ],
+      "MajorBattleDropWeights": [
+        -1100.0,
+        150.0,
+        650.0,
+        300.0
+      ]
+    }
+  },
+  {
+    "Damage": 16,
+    "Range": -0.65,
+    "SupplyMultiplier": 4.0,
+    "ArtilleryShotType": "DoubleCannister",
+    "BaseInheritance": null,
+    "ID": "DOUBLE_CANISTER",
+    "Name": "Items/DOUBLE_CANISTER/Basic/Name",
+    "Description": "Items/DOUBLE_CANISTER/Description",
+    "InventoryIconID": "ITEM_CanisterDouble",
+    "BustIconID": null,
+    "Price": 180,
+    "UnitTypeAllowed": "Artillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "DOUBLE_CANISTER",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        250.0,
+        0.0,
+        -250.0,
+        -150.0
+      ],
+      "MinorBattleDropWeights": [
+        -150.0,
+        -100.0,
+        -100.0,
+        -150.0
+      ],
+      "MajorBattleDropWeights": [
+        -100.0,
+        -100.0,
+        -100.0,
+        -150.0
+      ]
+    }
+  },
+  {
+    "Damage": 20,
+    "Range": -0.65,
+    "SupplyMultiplier": 4.0,
+    "ArtilleryShotType": "DoubleCannister",
+    "BaseInheritance": null,
+    "ID": "DOUBLE_CANISTER_2",
+    "Name": "Items/DOUBLE_CANISTER/Good/Name",
+    "Description": "Items/DOUBLE_CANISTER/Description",
+    "InventoryIconID": "ITEM_CanisterDouble",
+    "BustIconID": null,
+    "Price": 230,
+    "UnitTypeAllowed": "Artillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "DOUBLE_CANISTER_2",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        50.0,
+        250.0,
+        250.0,
+        -50.0
+      ],
+      "MinorBattleDropWeights": [
+        -600.0,
+        -100.0,
+        -100.0,
+        -50.0
+      ],
+      "MajorBattleDropWeights": [
+        -350.0,
+        -100.0,
+        -100.0,
+        -50.0
+      ]
+    }
+  },
+  {
+    "Damage": 24,
+    "Range": -0.65,
+    "SupplyMultiplier": 4.0,
+    "ArtilleryShotType": "DoubleCannister",
+    "BaseInheritance": null,
+    "ID": "DOUBLE_CANISTER_3",
+    "Name": "Items/DOUBLE_CANISTER/Excellent/Name",
+    "Description": "Items/DOUBLE_CANISTER/Description",
+    "InventoryIconID": "ITEM_CanisterDouble",
+    "BustIconID": null,
+    "Price": 280,
+    "UnitTypeAllowed": "Artillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "DOUBLE_CANISTER_3",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        -270.0,
+        0.0,
+        750.0,
+        50.0
+      ],
+      "MinorBattleDropWeights": [
+        -100350.0,
+        -350.0,
+        150.0,
+        50.0
+      ],
+      "MajorBattleDropWeights": [
+        -1350.0,
+        -100.0,
+        400.0,
+        50.0
+      ]
+    }
+  },
+  {
+    "Damage": 8,
+    "Range": -0.45,
+    "SupplyMultiplier": 3.0,
+    "ArtilleryShotType": "Grapheshot",
+    "BaseInheritance": null,
+    "ID": "GRAPESHOT",
+    "Name": "Items/GRAPESHOT/Basic/Name",
+    "Description": "Items/GRAPESHOT/Description",
+    "InventoryIconID": "ITEM_Grapeshot",
+    "BustIconID": null,
+    "Price": 90,
+    "UnitTypeAllowed": "Artillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "COMMON",
+    "Quality": "BASIC",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "GRAPESHOT",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        450.0,
+        200.0,
+        -50.0,
+        50.0
+      ],
+      "MinorBattleDropWeights": [
+        50.0,
+        100.0,
+        100.0,
+        50.0
+      ],
+      "MajorBattleDropWeights": [
+        100.0,
+        100.0,
+        100.0,
+        50.0
+      ]
+    }
+  },
+  {
+    "Damage": 12,
+    "Range": -0.45,
+    "SupplyMultiplier": 3.0,
+    "ArtilleryShotType": "Grapheshot",
+    "BaseInheritance": null,
+    "ID": "GRAPESHOT_2",
+    "Name": "Items/GRAPESHOT/Good/Name",
+    "Description": "Items/GRAPESHOT/Description",
+    "InventoryIconID": "ITEM_Grapeshot",
+    "BustIconID": null,
+    "Price": 140,
+    "UnitTypeAllowed": "Artillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "UNCOMMON",
+    "Quality": "GOOD",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "GRAPESHOT_2",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        250.0,
+        450.0,
+        450.0,
+        150.0
+      ],
+      "MinorBattleDropWeights": [
+        -400.0,
+        100.0,
+        100.0,
+        150.0
+      ],
+      "MajorBattleDropWeights": [
+        -150.0,
+        100.0,
+        100.0,
+        150.0
+      ]
+    }
+  },
+  {
+    "Damage": 16,
+    "Range": -0.45,
+    "SupplyMultiplier": 3.0,
+    "ArtilleryShotType": "Grapheshot",
+    "BaseInheritance": null,
+    "ID": "GRAPESHOT_3",
+    "Name": "Items/GRAPESHOT/Excellent/Name",
+    "Description": "Items/GRAPESHOT/Description",
+    "InventoryIconID": "ITEM_Grapeshot",
+    "BustIconID": null,
+    "Price": 190,
+    "UnitTypeAllowed": "Artillery",
+    "UnitTypeFlag": "ANY",
+    "Rarity": "RARE",
+    "Quality": "EXCELLENT",
+    "ItemType": "MAIN_AMMO",
+    "Variables": [],
+    "UseableByAI": true,
+    "ItemGenerationData": {
+      "ID": "GRAPESHOT_3",
+      "ItemType": "MAIN_AMMO",
+      "Qunatity": 0,
+      "ShopWeights": [
+        -70.0,
+        200.0,
+        950.0,
+        250.0
+      ],
+      "MinorBattleDropWeights": [
+        -100150.0,
+        -150.0,
+        350.0,
+        250.0
+      ],
+      "MajorBattleDropWeights": [
+        -1150.0,
+        100.0,
+        600.0,
+        250.0
+      ]
+    }
+  }
+]
