@@ -138,6 +138,7 @@ grid-template-columns:
 }
 
 .results-panel {
+  grid-row: 1;
   grid-column: 2 / span 2;
 }
 
@@ -659,9 +660,10 @@ grid-template-columns: repeat(8, minmax(0, 1fr));
   grid-column: 1 / -1;
 }
 
-  .results-panel {
-    order: 2;
-  }
+.results-panel {
+  grid-column: 2 / span 2;
+  grid-row: 1;
+}
 }
 
 @media (max-width: 600px) {
