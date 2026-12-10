@@ -4,6 +4,7 @@ import {
   calculateManpower,
   calculateMorale,
   calculateRange,
+  calculateReloadTime,
   calculateAccuracy,
   calculateCharge,
   calculateMelee,
@@ -105,8 +106,10 @@ function optionLabel(record) {
   return details ? `${displayName(record)} — ${details}` : displayName(record)
 }
 
-function StatRow({ name, base, total, scale = 100 }) {
+function StatRow({ name, base, total, scale = 100, suffix = '', lowerIsBetter = false }) {
   const difference = total - base
+  const isPositive = lowerIsBetter ? difference < 0 : difference > 0
+  const isNegative = lowerIsBetter ? difference > 0 : difference < 0
 
   const baseWidth = Math.max(
     0,
@@ -122,13 +125,13 @@ function StatRow({ name, base, total, scale = 100 }) {
     <div className="stat-row">
       <div className="stat-heading">
         <span>{formatLabel(name)}</span>
-        <span className={`stat-change ${difference > 0 ? 'is-positive' : ''} ${difference < 0 ? 'is-negative' : ''}`}>
-          {difference > 0 ? '+' : ''}{formatNumber(difference)}
+        <span className={`stat-change ${isPositive ? 'is-positive' : ''} ${isNegative ? 'is-negative' : ''}`}>
+          {difference > 0 ? '+' : ''}{formatNumber(difference)}{suffix && ` ${suffix}`}
         </span>
       </div>
       <div className="stat-values">
-        <span>Base <strong>{formatNumber(base)}</strong></span>
-        <span>Total <strong>{formatNumber(total)}</strong></span>
+        <span>Base <strong>{formatNumber(base)}{suffix && ` ${suffix}`}</strong></span>
+        <span>Total <strong>{formatNumber(total)}{suffix && ` ${suffix}`}</strong></span>
       </div>
       <div className="stat-bars" aria-hidden="true">
         <div className="stat-bar-line">
@@ -288,6 +291,7 @@ function App() {
     const morale = calculateMorale(selectedUnit, selectedEquipment)
     const rangedWeapon = equipmentById.get(rangedWeaponId)
     const range = calculateRange(rangedWeapon, selectedEquipment)
+    const reloadTime = calculateReloadTime(selectedUnit, rangedWeapon, selectedEquipment)
     const accuracy = calculateAccuracy(selectedUnit, rangedWeapon, selectedEquipment)
     const charge = calculateCharge(selectedUnit, selectedEquipment)
     const melee = calculateMelee(selectedUnit, selectedEquipment)
@@ -348,11 +352,15 @@ return [
   total: range,
     scale: 500,
   },
-  // {
-  //   name: 'Reload',
-  //   base: Number(selectedUnit.baseStats.ReloadSkill) || 0,
-  //   total: reload,
-  // },
+  ...(reloadTime
+    ? [{
+        name: 'Reload Time',
+        base: reloadTime.base,
+        total: reloadTime.total,
+        suffix: 's',
+        lowerIsBetter: true,
+      }]
+    : []),
   {
   name: 'Accuracy',
   base: Number(selectedUnit.baseStats.RangedSkill) || 0,
@@ -387,9 +395,7 @@ return [
 ]
   }, [selectedUnit, selectedEquipment, rangedWeaponId, equipmentById])
 
-  const firstColumnNames = new Set(['Morale', 'Range',
-    // 'Reload', 
-    'Accuracy'])
+  const firstColumnNames = new Set(['Morale', 'Range', 'Reload Time', 'Accuracy'])
 const secondColumnNames = new Set([
   'Melee',
   'Charge',

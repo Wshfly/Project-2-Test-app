@@ -51,6 +51,32 @@ export function calculateRange(rangedWeapon, selectedEquipment) {
   return rangedWeapon.Range * rangeMultiplier
 }
 
+export function calculateReloadTime(unit, rangedWeapon, selectedEquipment) {
+  if (!rangedWeapon) return null
+
+  const baseReloadTime = Number(rangedWeapon.ReloadTime)
+  const baseReloadSkill = Number(unit.baseStats.ReloadSkill) || 0
+  const reloadSkillBonus = selectedEquipment.reduce((total, { record }) => {
+    const bonus = (record.Variables || [])
+      .filter(
+        (variable) =>
+          variable.Variable === 'ReloadSkill' &&
+          Number.isFinite(Number(variable.Value)),
+      )
+      .reduce((sum, variable) => sum + Number(variable.Value), 0)
+
+    return total + bonus
+  }, 0)
+
+  const calculateTime = (reloadSkill) =>
+    (baseReloadTime * 1.1) * (1 - reloadSkill / 137.5)
+
+  return {
+    base: calculateTime(baseReloadSkill),
+    total: calculateTime(baseReloadSkill + reloadSkillBonus),
+  }
+}
+
 export function calculateAccuracy(unit, rangedWeapon, selectedEquipment) {
   const rangedSkill = Number(unit.baseStats.RangedSkill) || 0
   let bonus = 0
