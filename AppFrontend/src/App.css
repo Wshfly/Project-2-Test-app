@@ -1,15 +1,15 @@
 .app-shell {
   --ink: #886b50;
   --muted: #886b50;
-  --line: #423427;
-  --panel: #051233;
+  --line: #574533;
+  --panel: #010309;
   --panel-soft: #253243;
   --accent: #8a754b;
   --accent-bright: #505124;
   --green: #91aa7f;
   --red: #c87b69;
   --panel_bright: #E5CA9D;
-  --panel_dark: #504124;
+  --panel_dark: #786337;
 
   width: min(1440px, 100%);
   min-height: 100vh;
