@@ -1,13 +1,15 @@
 .app-shell {
   --ink: #e8e2d5;
-  --muted: #9c9b91;
-  --line: #45483f;
-  --panel: #20231f;
-  --panel-soft: #252923;
+  --muted: #8f999B;
+  --line: #6d787c;
+  --panel: #051233;
+  --panel-soft: #253243;
   --accent: #c4a66a;
   --accent-bright: #e2c47e;
   --green: #91aa7f;
   --red: #c87b69;
+  --panel_bright: #E5CA9D;
+  --panel_dark: #504124;
 
   width: min(1440px, 100%);
   min-height: 100vh;
@@ -160,11 +162,13 @@ grid-template-columns:
 .weapon-panel,
 .results-panel {
   padding: 24px;
+  background: var(--panel_bright);
 }
 
   .equipment-panel {
   margin-top: 20px;
   padding: 18px 24px;
+    background: var(--panel_bright);
 }
 
 .panel-heading {
@@ -172,17 +176,17 @@ grid-template-columns:
   align-items: start;
   justify-content: space-between;
   padding-bottom: 19px;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--panel_dark);
 }
 
 .panel-heading .eyebrow {
   margin-bottom: 6px;
-  font-size: 9px;
+  font-size: 12px;
 }
 
 .panel-heading h2 {
   margin: 0;
-  color: var(--ink);
+  color: var(--panel_dark);
   font-family: var(--serif);
   font-size: 25px;
   font-weight: 500;
@@ -190,7 +194,7 @@ grid-template-columns:
 
 .panel-count {
   padding: 7px 9px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--panel_dark);
   color: var(--accent-bright);
   font-size: 9px;
   letter-spacing: 0.11em;
