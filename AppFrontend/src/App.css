@@ -15,7 +15,7 @@
   min-height: 100vh;
   margin: 0 auto;
   padding: 0 42px 28px;
-  color: var(--ink);
+  color: var(--line);
 }
 
 .topbar {
