@@ -1,10 +1,10 @@
 .app-shell {
-  --ink: #e8e2d5;
-  --muted: #8f999B;
-  --line: #6d787c;
+  --ink: #423427;
+  --muted: #886b50;
+  --line: #423427;
   --panel: #051233;
   --panel-soft: #253243;
-  --accent: #c4a66a;
+  --accent: #8a754b;
   --accent-bright: #e2c47e;
   --green: #91aa7f;
   --red: #c87b69;
@@ -118,7 +118,7 @@
 
 .catalog-count span {
   margin-right: 6px;
-  color: var(--accent-bright);
+  color: var(--panel_dark);
   font-family: var(--serif);
   font-size: 23px;
 }
