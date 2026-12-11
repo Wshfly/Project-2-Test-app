@@ -1,5 +1,5 @@
 .app-shell {
-  --ink: #c09a77;
+  --ink: #886b50;
   --muted: #886b50;
   --line: #423427;
   --panel: #051233;
@@ -13,7 +13,7 @@
 
   width: min(1440px, 100%);
   min-height: 100vh;
-  margin: 0 auto;
+  margin: 0 auto; 
   padding: 0 42px 28px;
   color: var(--line);
 }
@@ -427,7 +427,7 @@ grid-template-columns: repeat(8, minmax(0, 1fr));
 }
 
 .stat-heading {
-  color: var(--ink);
+  color: var(--line);
   font-size: 11px;
   font-weight: 600;
 }
